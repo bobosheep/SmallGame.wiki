@@ -1,1 +1,1 @@
-[hihi](javascript:alert(123))Welcome to the SmallGame wiki!
+[hihi](https://github.com/bobosheep/SmallGame/wiki/Home/)Welcome to the SmallGame wiki!
